@@ -3,7 +3,7 @@
 An idiomatic Go reference implementation and interactive CLI demonstrating [Gemini agentic video understanding](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/capabilities/video-understanding) with the official Google Gen AI SDK (`google.golang.org/genai`). Provides reusable Go patterns, backend client factories, and production code examples (single-video, multi-video synthesis, multi-turn dialogue, token telemetry) alongside an interactive CLI tool—featuring active Think ➔ Act ➔ Observe dynamic timeline navigation, sub-second precision, and up to 96% token reduction compared to static frame ingestion.
 
 [![Go Version](https://img.shields.io/badge/Go-1.24+-00ADD8?style=flat&logo=go)](https://golang.org)
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](../../../LICENSE)
 [![Google Gen AI SDK](https://img.shields.io/badge/Google%20Gen%20AI%20SDK-v1.70.0-4285F4?logo=google)](https://pkg.go.dev/google.golang.org/genai)
 [![User Guide](https://img.shields.io/badge/Documentation-User%20Guide-blue?logo=markdown)](docs/user-guide.md)
 [![Developer Guide](https://img.shields.io/badge/Documentation-Developer%20Guide-blueviolet?logo=go)](docs/developers-guide.md)
@@ -230,7 +230,7 @@ Please make sure all Go code is properly formatted (`make fmt`), passes tests (`
 
 ## License
 
-Code in this repository is licensed under the [Apache 2.0 License](LICENSE).
+Code in this repository is licensed under the [Apache 2.0 License](../../../LICENSE).
 
 ---
 

@@ -435,10 +435,10 @@ Use the **Step 4: Run Live Demo** section in your Demo Generator Web UI for tail
 ---
  
 ### Step 5: Manual Agent Registration (If Needed)
- 
+
 If the setup script could not find an existing Gemini Enterprise App in your project, it will skip automatic registration. You can register the agent manually in the Google Cloud Console:
- 
-1. Go to the [Gemini Enterprise Console](https://console.cloud.google.com/gemini-enterprise/overview?project={{project-id}}).
+
+1. Go to the [Gemini Enterprise Console](https://console.cloud.google.com/gemini-enterprise/overview) and select the project where your app is configured.
 2. Create or select an **App** (e.g., an Agent Engine/Discovery Engine app).
 3. In the left-hand navigation pane, select **Agents**.
 4. Click **Create Agent** / **Register Agent**.
@@ -1044,4 +1044,3 @@ carries features the web app does not have (it generates external sample documen
 index them with a DataStore connector, for one). Change one and you have not changed the other.
 
 ---
-

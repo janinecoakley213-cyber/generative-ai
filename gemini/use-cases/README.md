@@ -11,9 +11,6 @@ This directory contains notebooks and resources that demonstrate how to use Gemi
 - [Applying LLMs to Data](applying-llms-to-data/): Learn how to apply LLMs to your data in BigQuery using Gemini.
 - [Code](code/): Learn how to use Gemini for various code-related tasks like analysis, retrieval-augmented generation, and security scanning.
 - [Customer Support](customer-support/): Learn how to build a customer support solution with Gemini.
-- [Data Augmentation](data-augmentation/): Learn how to use Gemini for text data augmentation.
-- [Data Generation](data-generation/): Learn how to generate synthetic data using Gemini.
-- [Diarized Transcription Summarization](diarized-transcription-summarization/): Learn how to perform diarized transcription and summarization with Gemini.
 - [Document Processing](document-processing/): Learn how to process and understand documents using Gemini.
 - [Education](education/): Explore use cases for Gemini in the education sector.
 - [Entity Extraction](entity-extraction/): A flexible solution for extracting structured information from documents using Gemini models via the Vertex AI API.
@@ -29,5 +26,4 @@ This directory contains notebooks and resources that demonstrate how to use Gemi
 - [Sheets Integration](sheets-integration/): Learn how to integrate Gemini with Google Sheets.
 - [Spatial Understanding](spatial-understanding/): Learn about spatial understanding with Gemini.
 - [Video Analysis](video-analysis/): Learn how to perform video analysis with Gemini.
-- [Video Thumbnail Generation](video-thumbnail-generation/): Learn how to generate video thumbnails with Gemini.
 - [Vision Assistant](vision-assistant/): Learn how to build an enhanced vision assistant with Gemini.

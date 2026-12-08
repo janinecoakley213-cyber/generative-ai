@@ -176,7 +176,7 @@ How do we test an onboarding flow that spans days? We write multi-turn Golden si
 #### Verifying Evaluations:
 Execute the direct ADK virtualenv script to run your delay simulations locally bypassing transient packaging registry issues:
 ```bash
-.venv/bin/adk eval ./app tests/eval/evalsets/idle_time_delay_eval.json --config_file_path tests/eval/eval_config.json
+.venv/bin/adk eval ./app tests/eval/evalsets/dead_time_delay_eval.json --config_file_path tests/eval/eval_config.json
 ```
 
 ---
