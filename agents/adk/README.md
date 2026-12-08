@@ -2,5 +2,5 @@
 
 The repository contains sample agents for:
 
-- [Python](https://github.com/google/adk-samples/tree/main/python)
-- [Java](https://github.com/google/adk-samples/tree/main/java)
+- [Python](https://github.com/google/adk-recipes/tree/main/contrib/python)
+- [Java](https://github.com/google/adk-recipes/tree/main/contrib/java)

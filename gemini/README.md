@@ -27,7 +27,6 @@ On Google Cloud, the Gemini API in Vertex AI provides a unified interface for in
 <!-- markdownlint-disable MD033 -->
 - [agent-engine/](agent-engine/): Learn how to use the Agent Engine with Gemini.
 - [agents/](agents/): Samples of how to build agents with Gemini.
-- [autocal/](autocal/): Learn about Autocal with Gemini.
 - [batch-prediction/](batch-prediction/): Learn how to use batch prediction with Gemini.
 - [chat-completions/](chat-completions/): Learn about chat completions with the Gemini API.
 - [code-execution/](code-execution/): Learn about code execution with Gemini.
@@ -36,7 +35,6 @@ On Google Cloud, the Gemini API in Vertex AI provides a unified interface for in
 - [evaluation/](evaluation/): Learn how to evaluate Gemini models.
 - [function-calling/](function-calling/): Learn how to use function calling with Gemini.
 - [getting-started/](getting-started/): Get started with the Gemini API.
-- [global-endpoint/](global-endpoint/): Learn how to use the global endpoint for Gemini.
 - [grounding/](grounding/): Learn about grounding with Gemini.
 - [logprobs/](logprobs/): Learn about logprobs with Gemini.
 - [long-context/](long-context/): Learn about long context with Gemini.

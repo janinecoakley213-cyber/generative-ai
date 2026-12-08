@@ -1,6 +1,6 @@
 # Cloud Run Streamlit Application with Gemini API in Vertex AI
 
-[![Run on Google Cloud](https://deploy.cloud.run/button.svg)](https://deploy.cloud.run)
+[![Run on Google Cloud](https://deploy.cloud.run/button.svg)](https://deploy.cloud.run/?git_repo=https://github.com/GoogleCloudPlatform/generative-ai.git&revision=main&dir=gemini/sample-apps/gemini-streamlit-cloudrun)
 
 | Authors                                        |
 |------------------------------------------------|

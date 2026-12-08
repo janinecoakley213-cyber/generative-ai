@@ -107,4 +107,4 @@ The audio streaming implementation uses:
 
 ## Deployment Notes
 
-For deploying behind a firewall, you may need to modify the WebRTC configuration. See the [Gradio WebRTC deployment documentation](https://fastrtc.org/deployment/) for more details.
+For deploying behind a firewall, you may need to modify the WebRTC configuration. See the [Gradio WebRTC deployment guide](https://github.com/gradio-app/fastrtc/blob/main/docs/deployment.md) for more details.

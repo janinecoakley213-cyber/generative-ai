@@ -1,6 +1,6 @@
 # Build Zero-Trust AI Agents, Part 2: Runtime Governance on Gemini Enterprise Agent Platform
 
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](../../../LICENSE)
 [![Platform](https://img.shields.io/badge/Google%20Cloud-Gemini%20Enterprise%20Agent%20Platform-4285F4.svg)](https://cloud.google.com)
 [![ADK](https://img.shields.io/badge/Framework-Google%20ADK-purple.svg)](https://adk.dev/)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-green.svg)](https://python.org)
@@ -161,5 +161,4 @@ To transition from the local simulation to enterprise production on Google Cloud
 5. **Agent Anomaly Detection (AAD)**: Ingest agent session telemetry into Agent Platform Audit and Google Cloud Security Command Center (SCC) with automated alerting playbooks.
 
 ---
-
 

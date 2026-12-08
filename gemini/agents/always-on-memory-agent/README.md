@@ -125,7 +125,7 @@ pip install -r requirements.txt
 export GOOGLE_API_KEY="your-gemini-api-key"
 ```
 
-Get your API key from [Vertex AI Studio](https://vertexai.google.com/) or [Google AI Studio](https://aistudio.google.com/).
+Get your Gemini API key from [Google AI Studio](https://aistudio.google.com/).
 
 ### 3. Start the agent
 
